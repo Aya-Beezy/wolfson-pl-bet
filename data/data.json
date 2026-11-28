@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:45:59Z",
+ "generated_at": "2026-11-28T23:07:07Z",
  "season": "2026/27",
  "gameweeks_played": 11,
  "next_gameweek": "Gameweek 12",
@@ -297,6 +297,14 @@
    "leading": false
   },
   {
+   "id": 346,
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "team": "Leeds",
+   "value": 5,
+   "leading": false
+  },
+  {
    "id": 399,
    "name": "Cherki",
    "full_name": "Rayan Cherki",
@@ -326,14 +334,6 @@
    "full_name": "Marcus Tavernier",
    "team": "Bournemouth",
    "value": 5,
-   "leading": false
-  },
-  {
-   "id": 426,
-   "name": "B.Fernandes",
-   "full_name": "Bruno Borges Fernandes",
-   "team": "Man Utd",
-   "value": 4,
    "leading": false
   }
  ],
