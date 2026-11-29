@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:45:53Z",
+ "generated_at": "2026-11-29T23:30:43Z",
  "season": "2026/27",
  "gameweeks_played": 11,
  "next_gameweek": "Gameweek 12",
@@ -261,7 +261,7 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 9,
+   "value": 10,
    "leading": true
   },
   {
@@ -329,10 +329,10 @@
    "leading": false
   },
   {
-   "id": 40,
-   "name": "Rogers",
-   "full_name": "Morgan Rogers",
-   "team": "Chelsea",
+   "id": 295,
+   "name": "McBurnie",
+   "full_name": "Oli McBurnie",
+   "team": "Hull City",
    "value": 5,
    "leading": false
   }
@@ -359,6 +359,14 @@
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
    "team": "Bournemouth",
+   "value": 5,
+   "leading": false
+  },
+  {
+   "id": 391,
+   "name": "Gvardiol",
+   "full_name": "Joško Gvardiol",
+   "team": "Man City",
    "value": 5,
    "leading": false
   },
@@ -407,14 +415,6 @@
    "name": "De Cuyper",
    "full_name": "Maxim De Cuyper",
    "team": "Brighton",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 391,
-   "name": "Gvardiol",
-   "full_name": "Joško Gvardiol",
-   "team": "Man City",
    "value": 4,
    "leading": false
   }
