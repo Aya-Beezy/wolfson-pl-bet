@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:40:22Z",
+ "generated_at": "2026-11-29T14:45:53Z",
  "season": "2026/27",
  "gameweeks_played": 11,
  "next_gameweek": "Gameweek 12",
@@ -297,6 +297,14 @@
    "leading": false
   },
   {
+   "id": 68,
+   "name": "Tavernier",
+   "full_name": "Marcus Tavernier",
+   "team": "Bournemouth",
+   "value": 6,
+   "leading": false
+  },
+  {
    "id": 346,
    "name": "Calvert-Lewin",
    "full_name": "Dominic Calvert-Lewin",
@@ -327,32 +335,32 @@
    "team": "Chelsea",
    "value": 5,
    "leading": false
-  },
-  {
-   "id": 68,
-   "name": "Tavernier",
-   "full_name": "Marcus Tavernier",
-   "team": "Bournemouth",
-   "value": 5,
-   "leading": false
   }
  ],
  "top_assists": [
+  {
+   "id": 366,
+   "name": "Wirtz",
+   "full_name": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 7,
+   "leading": true
+  },
   {
    "id": 124,
    "name": "Groß",
    "full_name": "Pascal Groß",
    "team": "Brighton",
    "value": 6,
-   "leading": true
+   "leading": false
   },
   {
-   "id": 366,
-   "name": "Wirtz",
-   "full_name": "Florian Wirtz",
-   "team": "Liverpool",
-   "value": 6,
-   "leading": true
+   "id": 79,
+   "name": "Evanilson",
+   "full_name": "Francisco Evanilson de Lima Barbosa",
+   "team": "Bournemouth",
+   "value": 5,
+   "leading": false
   },
   {
    "id": 13,
@@ -399,14 +407,6 @@
    "name": "De Cuyper",
    "full_name": "Maxim De Cuyper",
    "team": "Brighton",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 79,
-   "name": "Evanilson",
-   "full_name": "Francisco Evanilson de Lima Barbosa",
-   "team": "Bournemouth",
    "value": 4,
    "leading": false
   },
