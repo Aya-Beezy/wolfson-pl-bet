@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T05:11:53Z",
+ "generated_at": "2026-11-30T17:49:13Z",
  "season": "2026/27",
- "gameweeks_played": 11,
- "next_gameweek": "Gameweek 12",
+ "gameweeks_played": 12,
+ "next_gameweek": "Gameweek 13",
  "rules": {
   "champion_exact": 2,
   "top6_exact": 9,
@@ -16,243 +16,243 @@
  "table": [
   {
    "team": "Arsenal",
-   "played": 11,
+   "played": 12,
    "won": 9,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 1,
-   "gf": 17,
-   "ga": 7,
-   "pts": 28,
+   "gf": 19,
+   "ga": 9,
+   "pts": 29,
    "pos": 1,
    "gd": 10
   },
   {
-   "team": "Brighton",
-   "played": 11,
-   "won": 7,
-   "drawn": 1,
-   "lost": 3,
-   "gf": 26,
-   "ga": 9,
-   "pts": 22,
-   "pos": 2,
-   "gd": 17
-  },
-  {
    "team": "Man City",
-   "played": 11,
+   "played": 12,
    "won": 7,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 3,
-   "gf": 22,
-   "ga": 14,
-   "pts": 22,
-   "pos": 3,
+   "gf": 24,
+   "ga": 16,
+   "pts": 23,
+   "pos": 2,
    "gd": 8
   },
   {
-   "team": "Liverpool",
-   "played": 11,
-   "won": 6,
-   "drawn": 3,
-   "lost": 2,
-   "gf": 18,
+   "team": "Brighton",
+   "played": 12,
+   "won": 7,
+   "drawn": 1,
+   "lost": 4,
+   "gf": 26,
    "ga": 10,
-   "pts": 21,
+   "pts": 22,
+   "pos": 3,
+   "gd": 16
+  },
+  {
+   "team": "Liverpool",
+   "played": 12,
+   "won": 6,
+   "drawn": 4,
+   "lost": 2,
+   "gf": 19,
+   "ga": 11,
+   "pts": 22,
    "pos": 4,
    "gd": 8
   },
   {
    "team": "Bournemouth",
-   "played": 11,
-   "won": 5,
+   "played": 12,
+   "won": 6,
    "drawn": 3,
    "lost": 3,
-   "gf": 18,
-   "ga": 14,
-   "pts": 18,
-   "pos": 5,
-   "gd": 4
-  },
-  {
-   "team": "Brentford",
-   "played": 11,
-   "won": 4,
-   "drawn": 5,
-   "lost": 2,
    "gf": 20,
-   "ga": 11,
-   "pts": 17,
-   "pos": 6,
-   "gd": 9
-  },
-  {
-   "team": "Leeds",
-   "played": 11,
-   "won": 4,
-   "drawn": 5,
-   "lost": 2,
-   "gf": 14,
-   "ga": 9,
-   "pts": 17,
-   "pos": 7,
+   "ga": 15,
+   "pts": 21,
+   "pos": 5,
    "gd": 5
   },
   {
-   "team": "Chelsea",
-   "played": 11,
+   "team": "Brentford",
+   "played": 12,
    "won": 5,
-   "drawn": 1,
-   "lost": 5,
-   "gf": 20,
-   "ga": 20,
-   "pts": 16,
-   "pos": 8,
-   "gd": 0
+   "drawn": 5,
+   "lost": 2,
+   "gf": 24,
+   "ga": 11,
+   "pts": 20,
+   "pos": 6,
+   "gd": 13
   },
   {
-   "team": "Everton",
-   "played": 11,
-   "won": 4,
-   "drawn": 4,
-   "lost": 3,
-   "gf": 12,
-   "ga": 14,
-   "pts": 16,
-   "pos": 9,
-   "gd": -2
+   "team": "Leeds",
+   "played": 12,
+   "won": 5,
+   "drawn": 5,
+   "lost": 2,
+   "gf": 17,
+   "ga": 9,
+   "pts": 20,
+   "pos": 7,
+   "gd": 8
   },
   {
    "team": "Spurs",
-   "played": 11,
-   "won": 4,
+   "played": 12,
+   "won": 5,
    "drawn": 3,
    "lost": 4,
-   "gf": 12,
+   "gf": 14,
    "ga": 11,
-   "pts": 15,
-   "pos": 10,
-   "gd": 1
+   "pts": 18,
+   "pos": 8,
+   "gd": 3
   },
   {
    "team": "Hull City",
-   "played": 11,
-   "won": 3,
+   "played": 12,
+   "won": 4,
+   "drawn": 5,
+   "lost": 3,
+   "gf": 16,
+   "ga": 13,
+   "pts": 17,
+   "pos": 9,
+   "gd": 3
+  },
+  {
+   "team": "Everton",
+   "played": 12,
+   "won": 4,
    "drawn": 5,
    "lost": 3,
    "gf": 13,
-   "ga": 11,
-   "pts": 14,
-   "pos": 11,
-   "gd": 2
+   "ga": 15,
+   "pts": 17,
+   "pos": 10,
+   "gd": -2
   },
   {
-   "team": "Aston Villa",
-   "played": 11,
-   "won": 3,
-   "drawn": 5,
-   "lost": 3,
-   "gf": 14,
-   "ga": 17,
-   "pts": 14,
-   "pos": 12,
-   "gd": -3
+   "team": "Chelsea",
+   "played": 12,
+   "won": 5,
+   "drawn": 1,
+   "lost": 6,
+   "gf": 22,
+   "ga": 23,
+   "pts": 16,
+   "pos": 11,
+   "gd": -1
   },
   {
    "team": "Newcastle",
-   "played": 11,
-   "won": 3,
+   "played": 12,
+   "won": 4,
    "drawn": 4,
    "lost": 4,
-   "gf": 15,
+   "gf": 16,
    "ga": 18,
-   "pts": 13,
+   "pts": 16,
+   "pos": 12,
+   "gd": -2
+  },
+  {
+   "team": "Aston Villa",
+   "played": 12,
+   "won": 3,
+   "drawn": 6,
+   "lost": 3,
+   "gf": 16,
+   "ga": 19,
+   "pts": 15,
    "pos": 13,
    "gd": -3
   },
   {
-   "team": "Coventry City",
-   "played": 11,
-   "won": 4,
-   "drawn": 0,
-   "lost": 7,
-   "gf": 13,
-   "ga": 21,
+   "team": "Nott'm Forest",
+   "played": 12,
+   "won": 3,
+   "drawn": 3,
+   "lost": 6,
+   "gf": 12,
+   "ga": 17,
    "pts": 12,
    "pos": 14,
-   "gd": -8
-  },
-  {
-   "team": "Fulham",
-   "played": 11,
-   "won": 2,
-   "drawn": 5,
-   "lost": 4,
-   "gf": 11,
-   "ga": 13,
-   "pts": 11,
-   "pos": 15,
-   "gd": -2
+   "gd": -5
   },
   {
    "team": "Ipswich Town",
-   "played": 11,
+   "played": 12,
    "won": 3,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 6,
-   "gf": 15,
-   "ga": 22,
-   "pts": 11,
-   "pos": 16,
+   "gf": 17,
+   "ga": 24,
+   "pts": 12,
+   "pos": 15,
    "gd": -7
   },
   {
-   "team": "Nott'm Forest",
-   "played": 11,
+   "team": "Coventry City",
+   "played": 12,
+   "won": 4,
+   "drawn": 0,
+   "lost": 8,
+   "gf": 13,
+   "ga": 24,
+   "pts": 12,
+   "pos": 16,
+   "gd": -11
+  },
+  {
+   "team": "Fulham",
+   "played": 12,
    "won": 2,
-   "drawn": 3,
-   "lost": 6,
-   "gf": 9,
+   "drawn": 5,
+   "lost": 5,
+   "gf": 12,
    "ga": 15,
-   "pts": 9,
+   "pts": 11,
    "pos": 17,
-   "gd": -6
+   "gd": -3
   },
   {
    "team": "Sunderland",
-   "played": 11,
+   "played": 12,
    "won": 2,
    "drawn": 3,
-   "lost": 6,
+   "lost": 7,
    "gf": 8,
-   "ga": 17,
+   "ga": 19,
    "pts": 9,
    "pos": 18,
-   "gd": -9
+   "gd": -11
   },
   {
    "team": "Man Utd",
-   "played": 11,
+   "played": 12,
    "won": 1,
    "drawn": 5,
-   "lost": 5,
+   "lost": 6,
    "gf": 14,
-   "ga": 23,
+   "ga": 27,
    "pts": 8,
    "pos": 19,
-   "gd": -9
+   "gd": -13
   },
   {
    "team": "Crystal Palace",
-   "played": 11,
+   "played": 12,
    "won": 2,
    "drawn": 1,
-   "lost": 8,
-   "gf": 12,
-   "ga": 27,
+   "lost": 9,
+   "gf": 14,
+   "ga": 30,
    "pts": 7,
    "pos": 20,
-   "gd": -15
+   "gd": -16
   }
  ],
  "top_scorers": [
@@ -446,7 +446,7 @@
      "category": "top6",
      "slot": 2,
      "pick": "Chelsea",
-     "actual": 8,
+     "actual": 11,
      "points": 0,
      "status": "miss"
     },
@@ -470,7 +470,7 @@
      "category": "top6",
      "slot": 5,
      "pick": "Man City",
-     "actual": 3,
+     "actual": 2,
      "points": 1,
      "status": "near"
     },
@@ -478,7 +478,7 @@
      "category": "top6",
      "slot": 6,
      "pick": "Spurs",
-     "actual": 10,
+     "actual": 8,
      "points": 0,
      "status": "miss"
     },
@@ -486,7 +486,7 @@
      "category": "relegation",
      "slot": 18,
      "pick": "Hull City",
-     "actual": 11,
+     "actual": 9,
      "points": 0,
      "status": "miss"
     },
@@ -502,7 +502,7 @@
      "category": "relegation",
      "slot": 20,
      "pick": "Ipswich Town",
-     "actual": 16,
+     "actual": 15,
      "points": 0,
      "status": "miss"
     },
@@ -521,6 +521,110 @@
     {
      "category": "manager_sacked",
      "pick": "Arbeloa",
+     "points": 0,
+     "status": "missed"
+    }
+   ],
+   "total": 14,
+   "rank": 1
+  },
+  {
+   "player": "Tola",
+   "breakdown": {
+    "top6": 12,
+    "relegation": 0,
+    "top_scorer": 2,
+    "top_assists": 0,
+    "manager_sacked": 0
+   },
+   "lines": [
+    {
+     "category": "top6",
+     "slot": 1,
+     "pick": "Arsenal",
+     "actual": 1,
+     "points": 2,
+     "status": "exact"
+    },
+    {
+     "category": "top6",
+     "slot": 2,
+     "pick": "Man City",
+     "actual": 2,
+     "points": 9,
+     "status": "exact"
+    },
+    {
+     "category": "top6",
+     "slot": 3,
+     "pick": "Man Utd",
+     "actual": 19,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "top6",
+     "slot": 4,
+     "pick": "Chelsea",
+     "actual": 11,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "top6",
+     "slot": 5,
+     "pick": "Spurs",
+     "actual": 8,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "top6",
+     "slot": 6,
+     "pick": "Liverpool",
+     "actual": 4,
+     "points": 1,
+     "status": "near"
+    },
+    {
+     "category": "relegation",
+     "slot": 18,
+     "pick": "Coventry City",
+     "actual": 16,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "relegation",
+     "slot": 19,
+     "pick": "Hull City",
+     "actual": 9,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "relegation",
+     "slot": 20,
+     "pick": "Ipswich Town",
+     "actual": 15,
+     "points": 0,
+     "status": "miss"
+    },
+    {
+     "category": "top_scorer",
+     "pick": "Erling Haaland",
+     "points": 2,
+     "status": "leading"
+    },
+    {
+     "category": "top_assists",
+     "pick": "Rayan Cherki",
+     "points": 0,
+     "status": "behind"
+    },
+    {
+     "category": "manager_sacked",
+     "pick": "Lampard",
      "points": 0,
      "status": "missed"
     }
@@ -550,7 +654,7 @@
      "category": "top6",
      "slot": 2,
      "pick": "Chelsea",
-     "actual": 8,
+     "actual": 11,
      "points": 0,
      "status": "miss"
     },
@@ -566,7 +670,7 @@
      "category": "top6",
      "slot": 4,
      "pick": "Man City",
-     "actual": 3,
+     "actual": 2,
      "points": 1,
      "status": "near"
     },
@@ -574,7 +678,7 @@
      "category": "top6",
      "slot": 5,
      "pick": "Spurs",
-     "actual": 10,
+     "actual": 8,
      "points": 0,
      "status": "miss"
     },
@@ -598,7 +702,7 @@
      "category": "relegation",
      "slot": 19,
      "pick": "Ipswich Town",
-     "actual": 16,
+     "actual": 15,
      "points": 0,
      "status": "miss"
     },
@@ -606,7 +710,7 @@
      "category": "relegation",
      "slot": 20,
      "pick": "Hull City",
-     "actual": 11,
+     "actual": 9,
      "points": 0,
      "status": "miss"
     },
@@ -630,7 +734,7 @@
     }
    ],
    "total": 7,
-   "rank": 2
+   "rank": 3
   },
   {
    "player": "Akin",
@@ -670,7 +774,7 @@
      "category": "top6",
      "slot": 4,
      "pick": "Man City",
-     "actual": 3,
+     "actual": 2,
      "points": 1,
      "status": "near"
     },
@@ -678,7 +782,7 @@
      "category": "top6",
      "slot": 5,
      "pick": "Spurs",
-     "actual": 10,
+     "actual": 8,
      "points": 0,
      "status": "miss"
     },
@@ -686,7 +790,7 @@
      "category": "top6",
      "slot": 6,
      "pick": "Chelsea",
-     "actual": 8,
+     "actual": 11,
      "points": 0,
      "status": "miss"
     },
@@ -694,7 +798,7 @@
      "category": "relegation",
      "slot": 18,
      "pick": "Ipswich Town",
-     "actual": 16,
+     "actual": 15,
      "points": 0,
      "status": "miss"
     },
@@ -702,7 +806,7 @@
      "category": "relegation",
      "slot": 19,
      "pick": "Hull City",
-     "actual": 11,
+     "actual": 9,
      "points": 0,
      "status": "miss"
     },
@@ -710,7 +814,7 @@
      "category": "relegation",
      "slot": 20,
      "pick": "Coventry City",
-     "actual": 14,
+     "actual": 16,
      "points": 0,
      "status": "miss"
     },
@@ -734,111 +838,7 @@
     }
    ],
    "total": 6,
-   "rank": 3
-  },
-  {
-   "player": "Tola",
-   "breakdown": {
-    "top6": 4,
-    "relegation": 0,
-    "top_scorer": 2,
-    "top_assists": 0,
-    "manager_sacked": 0
-   },
-   "lines": [
-    {
-     "category": "top6",
-     "slot": 1,
-     "pick": "Arsenal",
-     "actual": 1,
-     "points": 2,
-     "status": "exact"
-    },
-    {
-     "category": "top6",
-     "slot": 2,
-     "pick": "Man City",
-     "actual": 3,
-     "points": 1,
-     "status": "near"
-    },
-    {
-     "category": "top6",
-     "slot": 3,
-     "pick": "Man Utd",
-     "actual": 19,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "top6",
-     "slot": 4,
-     "pick": "Chelsea",
-     "actual": 8,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "top6",
-     "slot": 5,
-     "pick": "Spurs",
-     "actual": 10,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "top6",
-     "slot": 6,
-     "pick": "Liverpool",
-     "actual": 4,
-     "points": 1,
-     "status": "near"
-    },
-    {
-     "category": "relegation",
-     "slot": 18,
-     "pick": "Coventry City",
-     "actual": 14,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "relegation",
-     "slot": 19,
-     "pick": "Hull City",
-     "actual": 11,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "relegation",
-     "slot": 20,
-     "pick": "Ipswich Town",
-     "actual": 16,
-     "points": 0,
-     "status": "miss"
-    },
-    {
-     "category": "top_scorer",
-     "pick": "Erling Haaland",
-     "points": 2,
-     "status": "leading"
-    },
-    {
-     "category": "top_assists",
-     "pick": "Rayan Cherki",
-     "points": 0,
-     "status": "behind"
-    },
-    {
-     "category": "manager_sacked",
-     "pick": "Lampard",
-     "points": 0,
-     "status": "missed"
-    }
-   ],
-   "total": 6,
-   "rank": 3
+   "rank": 4
   },
   {
    "player": "Wax",
@@ -862,7 +862,7 @@
      "category": "top6",
      "slot": 2,
      "pick": "Chelsea",
-     "actual": 8,
+     "actual": 11,
      "points": 0,
      "status": "miss"
     },
@@ -878,7 +878,7 @@
      "category": "top6",
      "slot": 4,
      "pick": "Man City",
-     "actual": 3,
+     "actual": 2,
      "points": 1,
      "status": "near"
     },
@@ -894,7 +894,7 @@
      "category": "top6",
      "slot": 6,
      "pick": "Spurs",
-     "actual": 10,
+     "actual": 8,
      "points": 0,
      "status": "miss"
     },
@@ -902,7 +902,7 @@
      "category": "relegation",
      "slot": 18,
      "pick": "Fulham",
-     "actual": 15,
+     "actual": 17,
      "points": 0,
      "status": "miss"
     },
@@ -910,7 +910,7 @@
      "category": "relegation",
      "slot": 19,
      "pick": "Ipswich Town",
-     "actual": 16,
+     "actual": 15,
      "points": 0,
      "status": "miss"
     },
@@ -918,7 +918,7 @@
      "category": "relegation",
      "slot": 20,
      "pick": "Hull City",
-     "actual": 11,
+     "actual": 9,
      "points": 0,
      "status": "miss"
     },
@@ -942,7 +942,7 @@
     }
    ],
    "total": 6,
-   "rank": 3
+   "rank": 4
   }
  ],
  "picks": {
