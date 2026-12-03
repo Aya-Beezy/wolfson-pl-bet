@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:47:01Z",
+ "generated_at": "2026-12-03T14:09:12Z",
  "season": "2026/27",
  "gameweeks_played": 12,
  "next_gameweek": "Gameweek 13",
@@ -261,7 +261,7 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 10,
+   "value": 11,
    "leading": true
   },
   {
@@ -270,6 +270,14 @@
    "full_name": "Alexander Isak",
    "team": "Liverpool",
    "value": 7,
+   "leading": false
+  },
+  {
+   "id": 453,
+   "name": "Barnes",
+   "full_name": "Harvey Barnes",
+   "team": "Newcastle",
+   "value": 6,
    "leading": false
   },
   {
@@ -285,6 +293,14 @@
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
    "team": "Bournemouth",
+   "value": 6,
+   "leading": false
+  },
+  {
+   "id": 295,
+   "name": "McBurnie",
+   "full_name": "Oli McBurnie",
+   "team": "Hull City",
    "value": 6,
    "leading": false
   },
@@ -319,22 +335,6 @@
    "team": "Man City",
    "value": 5,
    "leading": false
-  },
-  {
-   "id": 165,
-   "name": "João Pedro",
-   "full_name": "João Pedro Junqueira de Jesus",
-   "team": "Chelsea",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 295,
-   "name": "McBurnie",
-   "full_name": "Oli McBurnie",
-   "team": "Hull City",
-   "value": 5,
-   "leading": false
   }
  ],
  "top_assists": [
@@ -366,6 +366,14 @@
    "id": 391,
    "name": "Gvardiol",
    "full_name": "Joško Gvardiol",
+   "team": "Man City",
+   "value": 5,
+   "leading": false
+  },
+  {
+   "id": 237,
+   "name": "Ndiaye",
+   "full_name": "Iliman Ndiaye",
    "team": "Man City",
    "value": 5,
    "leading": false
@@ -407,14 +415,6 @@
    "name": "Cunha",
    "full_name": "Matheus Santos Carneiro da Cunha",
    "team": "Man Utd",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 115,
-   "name": "De Cuyper",
-   "full_name": "Maxim De Cuyper",
-   "team": "Brighton",
    "value": 4,
    "leading": false
   }
