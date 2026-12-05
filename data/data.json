@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:54:54Z",
+ "generated_at": "2026-12-05T23:37:22Z",
  "season": "2026/27",
  "gameweeks_played": 13,
  "next_gameweek": "Gameweek 14",
@@ -261,8 +261,16 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 11,
+   "value": 12,
    "leading": true
+  },
+  {
+   "id": 346,
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "team": "Leeds",
+   "value": 7,
+   "leading": false
   },
   {
    "id": 379,
@@ -321,18 +329,10 @@
    "leading": false
   },
   {
-   "id": 346,
-   "name": "Calvert-Lewin",
-   "full_name": "Dominic Calvert-Lewin",
-   "team": "Leeds",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 399,
-   "name": "Cherki",
-   "full_name": "Rayan Cherki",
-   "team": "Man City",
+   "id": 426,
+   "name": "B.Fernandes",
+   "full_name": "Bruno Borges Fernandes",
+   "team": "Man Utd",
    "value": 5,
    "leading": false
   }
@@ -403,18 +403,18 @@
    "leading": false
   },
   {
-   "id": 627,
-   "name": "Barcola",
-   "full_name": "Bradley Barcola",
-   "team": "Liverpool",
+   "id": 426,
+   "name": "B.Fernandes",
+   "full_name": "Bruno Borges Fernandes",
+   "team": "Man Utd",
    "value": 4,
    "leading": false
   },
   {
-   "id": 286,
-   "name": "Belloumi",
-   "full_name": "Mohamed Belloumi",
-   "team": "Hull City",
+   "id": 627,
+   "name": "Barcola",
+   "full_name": "Bradley Barcola",
+   "team": "Liverpool",
    "value": 4,
    "leading": false
   }
