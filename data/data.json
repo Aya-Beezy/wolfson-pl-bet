@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:15:53Z",
+ "generated_at": "2026-12-05T14:54:54Z",
  "season": "2026/27",
  "gameweeks_played": 13,
  "next_gameweek": "Gameweek 14",
@@ -379,6 +379,14 @@
    "leading": false
   },
   {
+   "id": 154,
+   "name": "Palmer",
+   "full_name": "Cole Palmer",
+   "team": "Chelsea",
+   "value": 5,
+   "leading": false
+  },
+  {
    "id": 13,
    "name": "Rice",
    "full_name": "Declan Rice",
@@ -407,14 +415,6 @@
    "name": "Belloumi",
    "full_name": "Mohamed Belloumi",
    "team": "Hull City",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 428,
-   "name": "Cunha",
-   "full_name": "Matheus Santos Carneiro da Cunha",
-   "team": "Man Utd",
    "value": 4,
    "leading": false
   }
