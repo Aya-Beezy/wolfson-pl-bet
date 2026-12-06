@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:53:39Z",
+ "generated_at": "2026-12-06T14:53:40Z",
  "season": "2026/27",
  "gameweeks_played": 13,
  "next_gameweek": "Gameweek 14",
@@ -265,6 +265,14 @@
    "leading": true
   },
   {
+   "id": 249,
+   "name": "Barry",
+   "full_name": "Thierno Barry",
+   "team": "Everton",
+   "value": 7,
+   "leading": false
+  },
+  {
    "id": 346,
    "name": "Calvert-Lewin",
    "full_name": "Dominic Calvert-Lewin",
@@ -285,14 +293,6 @@
    "name": "Barnes",
    "full_name": "Harvey Barnes",
    "team": "Newcastle",
-   "value": 6,
-   "leading": false
-  },
-  {
-   "id": 249,
-   "name": "Barry",
-   "full_name": "Thierno Barry",
-   "team": "Everton",
    "value": 6,
    "leading": false
   },
