@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:53:40Z",
+ "generated_at": "2026-12-06T23:45:11Z",
  "season": "2026/27",
  "gameweeks_played": 13,
  "next_gameweek": "Gameweek 14",
@@ -355,6 +355,14 @@
    "leading": false
   },
   {
+   "id": 13,
+   "name": "Rice",
+   "full_name": "Declan Rice",
+   "team": "Arsenal",
+   "value": 6,
+   "leading": false
+  },
+  {
    "id": 79,
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
@@ -383,14 +391,6 @@
    "name": "Palmer",
    "full_name": "Cole Palmer",
    "team": "Chelsea",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 13,
-   "name": "Rice",
-   "full_name": "Declan Rice",
-   "team": "Arsenal",
    "value": 5,
    "leading": false
   },
