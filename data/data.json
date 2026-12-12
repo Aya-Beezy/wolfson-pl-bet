@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:48:03Z",
+ "generated_at": "2026-12-12T21:17:22Z",
  "season": "2026/27",
  "gameweeks_played": 14,
  "next_gameweek": "Gameweek 15",
@@ -261,7 +261,7 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 12,
+   "value": 13,
    "leading": true
   },
   {
@@ -321,19 +321,19 @@
    "leading": false
   },
   {
+   "id": 40,
+   "name": "Rogers",
+   "full_name": "Morgan Rogers",
+   "team": "Chelsea",
+   "value": 6,
+   "leading": false
+  },
+  {
    "id": 68,
    "name": "Tavernier",
    "full_name": "Marcus Tavernier",
    "team": "Bournemouth",
    "value": 6,
-   "leading": false
-  },
-  {
-   "id": 426,
-   "name": "B.Fernandes",
-   "full_name": "Bruno Borges Fernandes",
-   "team": "Man Utd",
-   "value": 5,
    "leading": false
   }
  ],
@@ -355,6 +355,22 @@
    "leading": false
   },
   {
+   "id": 391,
+   "name": "Gvardiol",
+   "full_name": "Joško Gvardiol",
+   "team": "Man City",
+   "value": 6,
+   "leading": false
+  },
+  {
+   "id": 156,
+   "name": "Neto",
+   "full_name": "Pedro Lomba Neto",
+   "team": "Chelsea",
+   "value": 6,
+   "leading": false
+  },
+  {
    "id": 13,
    "name": "Rice",
    "full_name": "Declan Rice",
@@ -371,18 +387,18 @@
    "leading": false
   },
   {
-   "id": 391,
-   "name": "Gvardiol",
-   "full_name": "Joško Gvardiol",
+   "id": 237,
+   "name": "Ndiaye",
+   "full_name": "Iliman Ndiaye",
    "team": "Man City",
    "value": 5,
    "leading": false
   },
   {
-   "id": 237,
-   "name": "Ndiaye",
-   "full_name": "Iliman Ndiaye",
-   "team": "Man City",
+   "id": 95,
+   "name": "O.Dango",
+   "full_name": "Dango Ouattara",
+   "team": "Brentford",
    "value": 5,
    "leading": false
   },
@@ -399,22 +415,6 @@
    "name": "Anthony",
    "full_name": "Jaidon Anthony",
    "team": "Brentford",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 426,
-   "name": "B.Fernandes",
-   "full_name": "Bruno Borges Fernandes",
-   "team": "Man Utd",
-   "value": 4,
-   "leading": false
-  },
-  {
-   "id": 627,
-   "name": "Barcola",
-   "full_name": "Bradley Barcola",
-   "team": "Liverpool",
    "value": 4,
    "leading": false
   }
