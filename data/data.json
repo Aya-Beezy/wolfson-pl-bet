@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:51:46Z",
+ "generated_at": "2026-12-14T02:56:18Z",
  "season": "2026/27",
  "gameweeks_played": 14,
  "next_gameweek": "Gameweek 15",
@@ -265,6 +265,14 @@
    "leading": true
   },
   {
+   "id": 166,
+   "name": "N.Jackson",
+   "full_name": "Nicolas Jackson",
+   "team": "Aston Villa",
+   "value": 9,
+   "leading": false
+  },
+  {
    "id": 249,
    "name": "Barry",
    "full_name": "Thierno Barry",
@@ -286,6 +294,14 @@
    "full_name": "Alexander Isak",
    "team": "Liverpool",
    "value": 7,
+   "leading": false
+  },
+  {
+   "id": 52,
+   "name": "Alysson",
+   "full_name": "Alysson Edward Franco da Rocha dos Santos",
+   "team": "Aston Villa",
+   "value": 6,
    "leading": false
   },
   {
@@ -313,26 +329,10 @@
    "leading": false
   },
   {
-   "id": 166,
-   "name": "N.Jackson",
-   "full_name": "Nicolas Jackson",
-   "team": "Aston Villa",
-   "value": 6,
-   "leading": false
-  },
-  {
    "id": 40,
    "name": "Rogers",
    "full_name": "Morgan Rogers",
    "team": "Chelsea",
-   "value": 6,
-   "leading": false
-  },
-  {
-   "id": 68,
-   "name": "Tavernier",
-   "full_name": "Marcus Tavernier",
-   "team": "Bournemouth",
    "value": 6,
    "leading": false
   }
@@ -387,35 +387,35 @@
    "leading": false
   },
   {
+   "id": 127,
+   "name": "Gomez",
+   "full_name": "Diego Gómez Amarilla",
+   "team": "Brighton",
+   "value": 5,
+   "leading": false
+  },
+  {
+   "id": 53,
+   "name": "Manzambi",
+   "full_name": "Johan Manzambi",
+   "team": "Aston Villa",
+   "value": 5,
+   "leading": false
+  },
+  {
+   "id": 45,
+   "name": "McGinn",
+   "full_name": "John McGinn",
+   "team": "Aston Villa",
+   "value": 5,
+   "leading": false
+  },
+  {
    "id": 237,
    "name": "Ndiaye",
    "full_name": "Iliman Ndiaye",
    "team": "Man City",
    "value": 5,
-   "leading": false
-  },
-  {
-   "id": 95,
-   "name": "O.Dango",
-   "full_name": "Dango Ouattara",
-   "team": "Brentford",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 154,
-   "name": "Palmer",
-   "full_name": "Cole Palmer",
-   "team": "Chelsea",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 105,
-   "name": "Anthony",
-   "full_name": "Jaidon Anthony",
-   "team": "Brentford",
-   "value": 4,
    "leading": false
   }
  ],
