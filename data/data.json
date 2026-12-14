@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:56:18Z",
+ "generated_at": "2026-12-14T23:55:41Z",
  "season": "2026/27",
  "gameweeks_played": 14,
  "next_gameweek": "Gameweek 15",
@@ -297,6 +297,14 @@
    "leading": false
   },
   {
+   "id": 295,
+   "name": "McBurnie",
+   "full_name": "Oli McBurnie",
+   "team": "Hull City",
+   "value": 7,
+   "leading": false
+  },
+  {
    "id": 52,
    "name": "Alysson",
    "full_name": "Alysson Edward Franco da Rocha dos Santos",
@@ -317,14 +325,6 @@
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
    "team": "Bournemouth",
-   "value": 6,
-   "leading": false
-  },
-  {
-   "id": 295,
-   "name": "McBurnie",
-   "full_name": "Oli McBurnie",
-   "team": "Hull City",
    "value": 6,
    "leading": false
   },
