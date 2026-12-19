@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:14:15Z",
+ "generated_at": "2026-12-19T16:16:03Z",
  "season": "2026/27",
  "gameweeks_played": 15,
  "next_gameweek": "Gameweek 16",
@@ -261,7 +261,7 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 13,
+   "value": 14,
    "leading": true
   },
   {
@@ -270,6 +270,14 @@
    "full_name": "Nicolas Jackson",
    "team": "Aston Villa",
    "value": 9,
+   "leading": false
+  },
+  {
+   "id": 453,
+   "name": "Barnes",
+   "full_name": "Harvey Barnes",
+   "team": "Newcastle",
+   "value": 8,
    "leading": false
   },
   {
@@ -313,14 +321,6 @@
    "leading": false
   },
   {
-   "id": 453,
-   "name": "Barnes",
-   "full_name": "Harvey Barnes",
-   "team": "Newcastle",
-   "value": 6,
-   "leading": false
-  },
-  {
    "id": 79,
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
@@ -339,6 +339,14 @@
  ],
  "top_assists": [
   {
+   "id": 391,
+   "name": "Gvardiol",
+   "full_name": "Joško Gvardiol",
+   "team": "Man City",
+   "value": 7,
+   "leading": true
+  },
+  {
    "id": 366,
    "name": "Wirtz",
    "full_name": "Florian Wirtz",
@@ -351,14 +359,6 @@
    "name": "Groß",
    "full_name": "Pascal Groß",
    "team": "Brighton",
-   "value": 6,
-   "leading": false
-  },
-  {
-   "id": 391,
-   "name": "Gvardiol",
-   "full_name": "Joško Gvardiol",
-   "team": "Man City",
    "value": 6,
    "leading": false
   },
