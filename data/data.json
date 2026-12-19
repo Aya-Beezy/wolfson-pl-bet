@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:16:03Z",
+ "generated_at": "2026-12-19T20:43:11Z",
  "season": "2026/27",
  "gameweeks_played": 15,
  "next_gameweek": "Gameweek 16",
@@ -261,8 +261,16 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 14,
+   "value": 15,
    "leading": true
+  },
+  {
+   "id": 346,
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "team": "Leeds",
+   "value": 9,
+   "leading": false
   },
   {
    "id": 166,
@@ -285,14 +293,6 @@
    "name": "Barry",
    "full_name": "Thierno Barry",
    "team": "Everton",
-   "value": 7,
-   "leading": false
-  },
-  {
-   "id": 346,
-   "name": "Calvert-Lewin",
-   "full_name": "Dominic Calvert-Lewin",
-   "team": "Leeds",
    "value": 7,
    "leading": false
   },
@@ -339,20 +339,20 @@
  ],
  "top_assists": [
   {
+   "id": 366,
+   "name": "Wirtz",
+   "full_name": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 8,
+   "leading": true
+  },
+  {
    "id": 391,
    "name": "Gvardiol",
    "full_name": "Joško Gvardiol",
    "team": "Man City",
    "value": 7,
-   "leading": true
-  },
-  {
-   "id": 366,
-   "name": "Wirtz",
-   "full_name": "Florian Wirtz",
-   "team": "Liverpool",
-   "value": 7,
-   "leading": true
+   "leading": false
   },
   {
    "id": 124,
@@ -376,6 +376,14 @@
    "full_name": "Declan Rice",
    "team": "Arsenal",
    "value": 6,
+   "leading": false
+  },
+  {
+   "id": 627,
+   "name": "Barcola",
+   "full_name": "Bradley Barcola",
+   "team": "Liverpool",
+   "value": 5,
    "leading": false
   },
   {
@@ -407,14 +415,6 @@
    "name": "McGinn",
    "full_name": "John McGinn",
    "team": "Aston Villa",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 237,
-   "name": "Ndiaye",
-   "full_name": "Iliman Ndiaye",
-   "team": "Man City",
    "value": 5,
    "leading": false
   }
