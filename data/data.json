@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:50:10Z",
+ "generated_at": "2026-12-21T23:55:04Z",
  "season": "2026/27",
  "gameweeks_played": 15,
  "next_gameweek": "Gameweek 16",
@@ -281,6 +281,14 @@
    "leading": false
   },
   {
+   "id": 52,
+   "name": "Alysson",
+   "full_name": "Alysson Edward Franco da Rocha dos Santos",
+   "team": "Aston Villa",
+   "value": 8,
+   "leading": false
+  },
+  {
    "id": 453,
    "name": "Barnes",
    "full_name": "Harvey Barnes",
@@ -321,14 +329,6 @@
    "leading": false
   },
   {
-   "id": 52,
-   "name": "Alysson",
-   "full_name": "Alysson Edward Franco da Rocha dos Santos",
-   "team": "Aston Villa",
-   "value": 6,
-   "leading": false
-  },
-  {
    "id": 79,
    "name": "Evanilson",
    "full_name": "Francisco Evanilson de Lima Barbosa",
@@ -351,6 +351,14 @@
    "name": "Gvardiol",
    "full_name": "Joško Gvardiol",
    "team": "Man City",
+   "value": 7,
+   "leading": false
+  },
+  {
+   "id": 53,
+   "name": "Manzambi",
+   "full_name": "Johan Manzambi",
+   "team": "Aston Villa",
    "value": 7,
    "leading": false
   },
@@ -407,14 +415,6 @@
    "name": "Gomez",
    "full_name": "Diego Gómez Amarilla",
    "team": "Brighton",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 53,
-   "name": "Manzambi",
-   "full_name": "Johan Manzambi",
-   "team": "Aston Villa",
    "value": 5,
    "leading": false
   }
