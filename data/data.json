@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:07:51Z",
+ "generated_at": "2026-12-26T21:13:32Z",
  "season": "2026/27",
  "gameweeks_played": 16,
  "next_gameweek": "Gameweek 17",
@@ -261,22 +261,22 @@
    "name": "Haaland",
    "full_name": "Erling Haaland",
    "team": "Man City",
-   "value": 15,
+   "value": 16,
    "leading": true
-  },
-  {
-   "id": 346,
-   "name": "Calvert-Lewin",
-   "full_name": "Dominic Calvert-Lewin",
-   "team": "Leeds",
-   "value": 9,
-   "leading": false
   },
   {
    "id": 166,
    "name": "N.Jackson",
    "full_name": "Nicolas Jackson",
    "team": "Aston Villa",
+   "value": 10,
+   "leading": false
+  },
+  {
+   "id": 346,
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "team": "Leeds",
    "value": 9,
    "leading": false
   },
@@ -339,6 +339,22 @@
  ],
  "top_assists": [
   {
+   "id": 391,
+   "name": "Gvardiol",
+   "full_name": "Joško Gvardiol",
+   "team": "Man City",
+   "value": 8,
+   "leading": true
+  },
+  {
+   "id": 53,
+   "name": "Manzambi",
+   "full_name": "Johan Manzambi",
+   "team": "Aston Villa",
+   "value": 8,
+   "leading": true
+  },
+  {
    "id": 366,
    "name": "Wirtz",
    "full_name": "Florian Wirtz",
@@ -347,27 +363,11 @@
    "leading": true
   },
   {
-   "id": 391,
-   "name": "Gvardiol",
-   "full_name": "Joško Gvardiol",
-   "team": "Man City",
-   "value": 7,
-   "leading": false
-  },
-  {
-   "id": 53,
-   "name": "Manzambi",
-   "full_name": "Johan Manzambi",
-   "team": "Aston Villa",
-   "value": 7,
-   "leading": false
-  },
-  {
    "id": 115,
    "name": "De Cuyper",
    "full_name": "Maxim De Cuyper",
    "team": "Brighton",
-   "value": 6,
+   "value": 7,
    "leading": false
   },
   {
