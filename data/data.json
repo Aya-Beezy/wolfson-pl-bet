@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:22:14Z",
+ "generated_at": "2026-12-27T21:41:50Z",
  "season": "2026/27",
  "gameweeks_played": 16,
  "next_gameweek": "Gameweek 17",
@@ -297,6 +297,14 @@
    "leading": false
   },
   {
+   "id": 165,
+   "name": "João Pedro",
+   "full_name": "João Pedro Junqueira de Jesus",
+   "team": "Chelsea",
+   "value": 8,
+   "leading": false
+  },
+  {
    "id": 426,
    "name": "B.Fernandes",
    "full_name": "Bruno Borges Fernandes",
@@ -313,27 +321,19 @@
    "leading": false
   },
   {
+   "id": 26,
+   "name": "Havertz",
+   "full_name": "Kai Havertz",
+   "team": "Arsenal",
+   "value": 7,
+   "leading": false
+  },
+  {
    "id": 379,
    "name": "Isak",
    "full_name": "Alexander Isak",
    "team": "Liverpool",
    "value": 7,
-   "leading": false
-  },
-  {
-   "id": 295,
-   "name": "McBurnie",
-   "full_name": "Oli McBurnie",
-   "team": "Hull City",
-   "value": 7,
-   "leading": false
-  },
-  {
-   "id": 79,
-   "name": "Evanilson",
-   "full_name": "Francisco Evanilson de Lima Barbosa",
-   "team": "Bournemouth",
-   "value": 6,
    "leading": false
   }
  ],
@@ -387,6 +387,14 @@
    "leading": false
   },
   {
+   "id": 154,
+   "name": "Palmer",
+   "full_name": "Cole Palmer",
+   "team": "Chelsea",
+   "value": 6,
+   "leading": false
+  },
+  {
    "id": 13,
    "name": "Rice",
    "full_name": "Declan Rice",
@@ -395,26 +403,18 @@
    "leading": false
   },
   {
+   "id": 426,
+   "name": "B.Fernandes",
+   "full_name": "Bruno Borges Fernandes",
+   "team": "Man Utd",
+   "value": 5,
+   "leading": false
+  },
+  {
    "id": 627,
    "name": "Barcola",
    "full_name": "Bradley Barcola",
    "team": "Liverpool",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 79,
-   "name": "Evanilson",
-   "full_name": "Francisco Evanilson de Lima Barbosa",
-   "team": "Bournemouth",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 127,
-   "name": "Gomez",
-   "full_name": "Diego Gómez Amarilla",
-   "team": "Brighton",
    "value": 5,
    "leading": false
   }
