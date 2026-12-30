@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:25:04Z",
+ "generated_at": "2026-12-30T23:58:52Z",
  "season": "2026/27",
  "gameweeks_played": 17,
  "next_gameweek": "Gameweek 18",
@@ -265,6 +265,14 @@
    "leading": true
   },
   {
+   "id": 453,
+   "name": "Barnes",
+   "full_name": "Harvey Barnes",
+   "team": "Newcastle",
+   "value": 10,
+   "leading": false
+  },
+  {
    "id": 346,
    "name": "Calvert-Lewin",
    "full_name": "Dominic Calvert-Lewin",
@@ -281,6 +289,14 @@
    "leading": false
   },
   {
+   "id": 165,
+   "name": "João Pedro",
+   "full_name": "João Pedro Junqueira de Jesus",
+   "team": "Chelsea",
+   "value": 9,
+   "leading": false
+  },
+  {
    "id": 52,
    "name": "Alysson",
    "full_name": "Alysson Edward Franco da Rocha dos Santos",
@@ -289,27 +305,11 @@
    "leading": false
   },
   {
-   "id": 453,
-   "name": "Barnes",
-   "full_name": "Harvey Barnes",
-   "team": "Newcastle",
-   "value": 8,
-   "leading": false
-  },
-  {
-   "id": 165,
-   "name": "João Pedro",
-   "full_name": "João Pedro Junqueira de Jesus",
-   "team": "Chelsea",
-   "value": 8,
-   "leading": false
-  },
-  {
    "id": 426,
    "name": "B.Fernandes",
    "full_name": "Bruno Borges Fernandes",
    "team": "Man Utd",
-   "value": 7,
+   "value": 8,
    "leading": false
   },
   {
@@ -339,11 +339,11 @@
  ],
  "top_assists": [
   {
-   "id": 391,
-   "name": "Gvardiol",
-   "full_name": "Joško Gvardiol",
-   "team": "Man City",
-   "value": 8,
+   "id": 366,
+   "name": "Wirtz",
+   "full_name": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 10,
    "leading": true
   },
   {
@@ -351,16 +351,16 @@
    "name": "Manzambi",
    "full_name": "Johan Manzambi",
    "team": "Aston Villa",
-   "value": 8,
-   "leading": true
+   "value": 9,
+   "leading": false
   },
   {
-   "id": 366,
-   "name": "Wirtz",
-   "full_name": "Florian Wirtz",
-   "team": "Liverpool",
+   "id": 391,
+   "name": "Gvardiol",
+   "full_name": "Joško Gvardiol",
+   "team": "Man City",
    "value": 8,
-   "leading": true
+   "leading": false
   },
   {
    "id": 115,
@@ -376,6 +376,14 @@
    "full_name": "Pascal Groß",
    "team": "Brighton",
    "value": 7,
+   "leading": false
+  },
+  {
+   "id": 45,
+   "name": "McGinn",
+   "full_name": "John McGinn",
+   "team": "Aston Villa",
+   "value": 6,
    "leading": false
   },
   {
@@ -403,19 +411,11 @@
    "leading": false
   },
   {
-   "id": 426,
-   "name": "B.Fernandes",
-   "full_name": "Bruno Borges Fernandes",
-   "team": "Man Utd",
-   "value": 5,
-   "leading": false
-  },
-  {
-   "id": 627,
-   "name": "Barcola",
-   "full_name": "Bradley Barcola",
-   "team": "Liverpool",
-   "value": 5,
+   "id": 106,
+   "name": "Thiago",
+   "full_name": "Igor Thiago Nascimento Rodrigues",
+   "team": "Brentford",
+   "value": 6,
    "leading": false
   }
  ],
