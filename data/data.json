@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:11:40Z",
+ "generated_at": "2027-01-01T23:00:06Z",
  "season": "2026/27",
  "gameweeks_played": 18,
  "next_gameweek": "Gameweek 19",
@@ -265,18 +265,18 @@
    "leading": true
   },
   {
-   "id": 453,
-   "name": "Barnes",
-   "full_name": "Harvey Barnes",
-   "team": "Newcastle",
-   "value": 10,
-   "leading": false
-  },
-  {
    "id": 346,
    "name": "Calvert-Lewin",
    "full_name": "Dominic Calvert-Lewin",
    "team": "Leeds",
+   "value": 11,
+   "leading": false
+  },
+  {
+   "id": 453,
+   "name": "Barnes",
+   "full_name": "Harvey Barnes",
+   "team": "Newcastle",
    "value": 10,
    "leading": false
   },
